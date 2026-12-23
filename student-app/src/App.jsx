@@ -33,7 +33,7 @@ function App() {
             name: "Dagim",
             email: "dagim@example.com",
             course: "Civil Engineerign",
-            image: "https://i.pravatar.cc/150?img=13"
+            image: "https://i.pravatar.cc/150?img="
         }
     ]);
 
